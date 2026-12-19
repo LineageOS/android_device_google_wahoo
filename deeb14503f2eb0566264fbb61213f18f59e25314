@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5dc66700_86746e0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39092
+      },
+      "writtenOn": "2026-12-19T23:27:39Z",
+      "side": 1,
+      "message": "Next try with author, date and change id copied from [bonito](https://review.lineageos.org/c/LineageOS/android_device_google_bonito/+/483206).",
+      "revId": "deeb14503f2eb0566264fbb61213f18f59e25314",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
