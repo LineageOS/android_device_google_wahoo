@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9dffac5d_7cb09711",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39092
+      },
+      "writtenOn": "2026-12-19T22:18:15Z",
+      "side": 1,
+      "message": "Hi, I have successfully relocked the bootloader of my Pixel 2 with this patch. It\u0027s basically an application of change I0578219addb01f094ecd9ec386e820aaf972c284. As it\u0027s my first contribution, please guide me and forgive me, if I\u0027m doing sth. wrong or ask stupid questions.",
+      "revId": "5544818c6d9f081e16cef2cb824cda0e6a185361",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
